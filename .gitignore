@@ -4,6 +4,9 @@ node_modules/
 .idea/
 .vscode/
 
+CLAUDE.md
+docs/
+
 # Example app build output
 example/node_modules/
 example/package-lock.json
